@@ -1,0 +1,36 @@
+{
+  "name": "beautiful-iterator",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A powerful, type-safe, and highly extensible iterator library for TypeScript/JavaScript, supporting both synchronous and asynchronous processing with dedicated sequential and parallel modes.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc && npm run build:browser",
+    "build:browser": "esbuild src/index.ts --bundle --format=iife --global-name=BeautifulIterator --outfile=dist/beautiful-iterator.js --minify",
+    "test": "node --loader ts-node/esm src/test.ts",
+    "docs": "npx typedoc"
+  },
+  "keywords": [
+    "iterator",
+    "iterable",
+    "async-iterator",
+    "stream",
+    "functional",
+    "parallel",
+    "typescript"
+  ],
+  "author": "Wayne",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^24.12.2",
+    "esbuild": "^0.28.0",
+    "ts-node": "^10.9.2",
+    "typedoc": "^0.28.19",
+    "typescript": "^5.5.3"
+  }
+}
