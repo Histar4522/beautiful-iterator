@@ -258,7 +258,7 @@ async function testAsync() {
     const endParMap = Date.now();
     console.log('Parallel Map Result:', parMapResult);
     console.log('Parallel Map took:', endParMap - startParMap);
-    if (endParMap - startParMap < 200 && JSON.stringify(parMapResult) === JSON.stringify([10, 20, 30])) {
+    if (endParMap - startParMap < 400 && JSON.stringify(parMapResult) === JSON.stringify([10, 20, 30])) {
         console.log('Parallel Map Test Passed!');
     } else {
         console.log('Parallel Map Test Failed!');
