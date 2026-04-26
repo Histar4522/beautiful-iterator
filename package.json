@@ -26,6 +26,7 @@
   ],
   "author": "Wayne",
   "license": "MIT",
+  "repository": "github:Histar4522/beautiful-iterator",
   "devDependencies": {
     "@types/node": "^24.12.2",
     "esbuild": "^0.28.0",
